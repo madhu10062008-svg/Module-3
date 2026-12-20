@@ -19,3 +19,4 @@ print(sum(l))
 <img width="273" height="92" alt="image" src="https://github.com/user-attachments/assets/0b3eeff3-7da7-4e06-82ca-4eae6da9240f" />
 
 ## Result
+Successfully wrote a Python program that calculates the sum of all elements in a list.
