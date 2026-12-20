@@ -29,3 +29,4 @@ print(es)
 <img width="311" height="238" alt="503008541-32ff9263-fb76-49a8-953b-497d5a87bbea" src="https://github.com/user-attachments/assets/b03c7308-fc63-43b4-b3ad-cfdb515e8eb5" />
 
 ## Result
+Successfully wrote a Python program that accepts a string and removes the character at a specified index.
