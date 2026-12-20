@@ -22,3 +22,4 @@ print("the string is a palindrome." if string==string[::-1] else " it is not a p
 <img width="906" height="92" alt="503008882-dc1905a7-0e51-4c55-b73a-976b34df7985" src="https://github.com/user-attachments/assets/139d9f97-7ee1-4186-95a4-002950d4d50e" />
 
 ## Result
+Successfully wrote a Python program that accepts a string and removes the character at a specified index.
