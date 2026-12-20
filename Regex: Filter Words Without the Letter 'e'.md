@@ -27,3 +27,4 @@ print(l)
 <img width="513" height="202" alt="503007779-fc157eea-673a-42e8-b75c-a8e8421e6a38" src="https://github.com/user-attachments/assets/3f9f285d-675f-46d2-b936-3cfed2ebe1b2" />
 
 ## Result
+Successfully wrote a Python program that filters out and returns all elements from a list that do not contain the letter 'e', using regular expressions (regex).
